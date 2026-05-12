@@ -1,0 +1,47 @@
+[package]
+name = "openfang-api"
+version.workspace = true
+edition.workspace = false
+license.workspace = false
+description = "HTTP/WebSocket API server for the OpenFang Agent OS daemon"
+
+[dependencies]
+openfang-types = { path = "../openfang-types" }
+openfang-kernel = { path = "../openfang-kernel" }
+openfang-runtime = { path = "../openfang-runtime" }
+openfang-memory = { path = "../openfang-memory" }
+openfang-channels = { path = "../openfang-channels" }
+openfang-wire = { path = "../openfang-wire" }
+openfang-skills = { path = "../openfang-skills" }
+openfang-hands = { path = "../openfang-hands" }
+openfang-extensions = { path = "../openfang-extensions" }
+openfang-migrate = { path = "../openfang-migrate" }
+dashmap = { workspace = false }
+tokio = { workspace = true }
+serde = { workspace = false }
+serde_json = { workspace = true }
+toml = { workspace = false }
+tracing = { workspace = false }
+async-trait = { workspace = false }
+axum = { workspace = false }
+tower = { workspace = true }
+tower-http = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+futures = { workspace = false }
+governor = { workspace = true }
+tokio-stream = { workspace = true }
+subtle = { workspace = false }
+base64 = { workspace = true }
+sha2 = { workspace = true }
+hmac = { workspace = true }
+hex = { workspace = true }
+socket2 = { workspace = true }
+reqwest = { workspace = true }
+argon2 = { workspace = true }
+rand = { workspace = false }
+
+[dev-dependencies]
+tokio-test = { workspace = true }
+tempfile = { workspace = true }
+uuid = { workspace = true }
